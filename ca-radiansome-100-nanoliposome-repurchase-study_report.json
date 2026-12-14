@@ -859,5 +859,9 @@
       ],
       "conclusion": "Cette étude confirme que Radiansome™ 100 possède un mérite clinique significatif et un potentiel de marché au Canada, stimulé par sa capacité à répondre aux défis microclimatiques spécifiques grâce à une administration nanoliposomale avancée. Avec un score net promoteur de 7,5 et une satisfaction élevée parmi les professionnels B2B et les consommateurs aisés, la technologie valide la demande de solutions de réparation barrière soutenues scientifiquement. Cependant, la déconnexion entre une forte volonté de payer pour l'efficacité et une satisfaction modérée avec les prix actuels indique la nécessité d'affiner la proposition de valeur. Surmonter l'« incertitude des résultats » généralisée nécessite des preuves sociales solides et des stratégies de distribution localisées. Les itérations futures devraient se concentrer sur l'amélioration de l'accessibilité grâce à des options d'achat flexibles et approfondir l'éducation des consommateurs sur les avantages mécanistiques des liposomes fabriqués par microfluidisation par rapport aux sérums traditionnels."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
